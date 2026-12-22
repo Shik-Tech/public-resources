@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "models": {
+    "n32b-v2": {
+      "files": [
+        {
+          "version": "4.5.6",
+          "variant": "Advanced Macros+",
+          "channel": "stable",
+          "path": "N32B-Firmware/v2/firmware_v4.5.6.hex",
+          "sha256": "41bcc7ab06805ce93822ca54e835c302e2719fa16fddde3dfd6a2721e0cd4fb8",
+          "size": 58469,
+          "description": "Serial1 port bug fixes",
+          "notes": null,
+          "released": null,
+          "minAppVersion": null
+        },
+        {
+          "version": "4.5.5",
+          "variant": "Advanced Macros+",
+          "channel": "stable",
+          "path": "N32B-Firmware/v2/firmware_v4.5.5.hex",
+          "sha256": "0b3f44987e7e94cd5f7b0a8889a576767ffa0795e10cf201b74de1e07dfb725c",
+          "size": 59001,
+          "description": "RPN/NRPN Bug fixes",
+          "notes": null,
+          "released": null,
+          "minAppVersion": null
+        },
+        {
+          "version": "4.5.4",
+          "variant": "Advanced Macros+",
+          "channel": "stable",
+          "path": "N32B-Firmware/v2/firmware_v4.5.4.hex",
+          "sha256": "cae9f5077adf759d95d7ef5dcb7229ccf4734f98aecf09daf1f65281427e7025",
+          "size": 58976,
+          "description": "Bug fixes",
+          "notes": null,
+          "released": null,
+          "minAppVersion": null
+        },
+        {
+          "version": "4.5.2",
+          "variant": "Advanced Macros",
+          "channel": "stable",
+          "path": "N32B-Firmware/v2/firmware_v4.5.2.hex",
+          "sha256": "11080c2cb810099ddb7edb57b9575086efceaba46064959c6e4dc7852cc02b7b",
+          "size": 56808,
+          "description": "Advanced macros",
+          "notes": null,
+          "released": null,
+          "minAppVersion": null
+        },
+        {
+          "version": "4.0.2",
+          "variant": "Standard CC",
+          "channel": "stable",
+          "path": "N32B-Firmware/v2/firmware_v4.0.2.hex",
+          "sha256": "974f4d5bbb62c59a37dbd620e26df42ba22f97a321450e6748e8810b4c52c2d5",
+          "size": 57835,
+          "description": "Fix precision issues",
+          "notes": null,
+          "released": null,
+          "minAppVersion": null
+        },
+        {
+          "version": "4.0.1",
+          "variant": "Standard CC",
+          "channel": "stable",
+          "path": "N32B-Firmware/v2/firmware_v4.0.1.hex",
+          "sha256": "863d04a34492141f88fdfb4d0d60c7cbab68d3ceafd845dc8b4c3eb155ddc768",
+          "size": 58260,
+          "description": "Extensive macro options",
+          "notes": null,
+          "released": null,
+          "minAppVersion": null
+        },
+        {
+          "version": "3.6.1",
+          "variant": "Standard CC",
+          "channel": "stable",
+          "path": "N32B-Firmware/v2/firmware_v3.6.1.hex",
+          "sha256": "3fb84d5841fa216449fd96c633d994437162e855cced024f4ecd3dd4ac46ff86",
+          "size": 54864,
+          "description": "The old classic firmware",
+          "notes": null,
+          "released": null,
+          "minAppVersion": null
+        },
+        {
+          "version": "30.1.1",
+          "variant": "SysEx Beta",
+          "channel": "beta",
+          "path": "N32B-Firmware/v2/firmware_v30.1.1.hex",
+          "sha256": "598f648abbd1a1120817426d4c69a557d421971f1c5a9804f67717ca489cafed",
+          "size": 53846,
+          "description": "SysEx only messages",
+          "notes": null,
+          "released": null,
+          "minAppVersion": null
+        }
+      ]
+    },
+    "n32b-v3": {
+      "files": [
+        {
+          "version": "4.5.6",
+          "variant": "Advanced Macros+",
+          "channel": "stable",
+          "path": "N32B-Firmware/v3/firmware_v4.5.6.hex",
+          "sha256": "ba22ea4d3495b268d5c19af2e7cbe20d4b77cfefe1bac3b618743f06d2ebe6c0",
+          "size": 53044,
+          "description": "Serial1 port bug fixes",
+          "notes": null,
+          "released": null,
+          "minAppVersion": null
+        },
+        {
+          "version": "4.5.5",
+          "variant": "Advanced Macros+",
+          "channel": "stable",
+          "path": "N32B-Firmware/v3/firmware_v4.5.5.hex",
+          "sha256": "d20659bf09fb4fba2c177a9e92ad27c681aca403b0bdd8564d98f79d28d089d0",
+          "size": 53576,
+          "description": "RPN/NRPN Bug fixes",
+          "notes": null,
+          "released": null,
+          "minAppVersion": null
+        },
+        {
+          "version": "4.5.4",
+          "variant": "Advanced Macros+",
+          "channel": "stable",
+          "path": "N32B-Firmware/v3/firmware_v4.5.4.hex",
+          "sha256": "19a8d4fecc463ade8885e528b037f7db53dbc6ef59276109221547de94895fa3",
+          "size": 53551,
+          "description": "Bug fixes",
+          "notes": null,
+          "released": null,
+          "minAppVersion": null
+        },
+        {
+          "version": "4.5.2",
+          "variant": "Advanced Macros",
+          "channel": "stable",
+          "path": "N32B-Firmware/v3/firmware_v4.5.2.hex",
+          "sha256": "06c21d49eeff4c3adf781d3cd70cb0cf733130eeb6fff2b045040c0939a6a779",
+          "size": 50765,
+          "description": "Advanced macros",
+          "notes": null,
+          "released": null,
+          "minAppVersion": null
+        }
+      ]
+    },
+    "n32b-slim": {
+      "files": [
+        {
+          "version": "1.1.7",
+          "variant": null,
+          "channel": "stable",
+          "path": "N32B-SLIM-Firmware/n32b_slim_firmware_1_1_7.uf2",
+          "sha256": "b8e19207086c59545864cb264a02b93b293b0e9fb3db7fc813c0c071f89dec1f",
+          "size": 77824,
+          "description": null,
+          "notes": null,
+          "released": null,
+          "minAppVersion": null
+        },
+        {
+          "version": "1.1.0",
+          "variant": null,
+          "channel": "stable",
+          "path": "N32B-SLIM-Firmware/n32b_slim_firmware_1_1_0.uf2",
+          "sha256": "5cd57922457548c031fb67a87b2606b5a2aacd0b5d53a78e678fff9f19bcdfa8",
+          "size": 72192,
+          "description": null,
+          "notes": null,
+          "released": null,
+          "minAppVersion": null
+        },
+        {
+          "version": "1.0.7",
+          "variant": null,
+          "channel": "stable",
+          "path": "N32B-SLIM-Firmware/n32b_slim_firmware_1_0_7.uf2",
+          "sha256": "cc3f8442d79c3332095ab9480e1643dc74e4aca46d5c03bd4635b8d616d13f1a",
+          "size": 72192,
+          "description": null,
+          "notes": null,
+          "released": null,
+          "minAppVersion": null
+        },
+        {
+          "version": "1.0.6",
+          "variant": null,
+          "channel": "stable",
+          "path": "N32B-SLIM-Firmware/n32b_slim_firmware_1_0_6.uf2",
+          "sha256": "71c04543465540badd2921b596f2f1128711668998bfa4e019343ce60ad8ed26",
+          "size": 72192,
+          "description": null,
+          "notes": null,
+          "released": null,
+          "minAppVersion": null
+        },
+        {
+          "version": "1.0.5",
+          "variant": null,
+          "channel": "stable",
+          "path": "N32B-SLIM-Firmware/n32b_slim_firmware_1_0_5.uf2",
+          "sha256": "7f2c28197df9d7d3eedf61e1e9b224d0b7fc8a17475a1744b62f67679407db5f",
+          "size": 98816,
+          "description": null,
+          "notes": null,
+          "released": null,
+          "minAppVersion": null
+        }
+      ]
+    },
+    "s32-v1": {
+      "latest": "S32-Firmware/latest.json"
+    }
+  }
+}
